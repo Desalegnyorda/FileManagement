@@ -1,0 +1,36 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Frontend build outputs
+sakai-ng/node_modules/
+sakai-ng/dist/
+sakai-ng/.angular/
+sakai-ng/.vscode/
+sakai-ng/coverage/
+
+# IDE specific files
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Local development
+appsettings.Development.json
